@@ -7,7 +7,7 @@
 * Includes bundled **yt-dlp** | **Deno** | **ffmpeg** executables and binaries with no setup or configuration required.
 * The songs are converted in .mp3 format as the final output inside "DDLC-1.1.1-pc\game\Submods\YouTube Music\temp" at around 130-150kbps matching Youtube's native quality of audio streaming. That can be tweaked easily.
 * Switching between songs has a fade in and out effect.
-* You need a Windows installation (I use Windows 10 LTSC) along with Monika in DJ mood.
+* You need a Windows 10/11 installation (I use Windows 10 LTSC) along with Monika in DJ mood.
 
 **Installation:**
 * Make sure you say goodbye to Monika and that the game is closed.
