@@ -2,13 +2,11 @@
 # Register the submod
 init -990 python:
     store.mas_submod_utils.Submod(
-        author="Booplicate",
-        name="YouTube Music",
+        author="GhostThe13th and Booplicate",
+        name="YouTube Music Fixed",
         description=(
-            "A submod which allows you to listen to music from YouTube in the game. "
-            "Monika searches songs by names, but you can also give her direct youtube links.\n"
-            "Recommended to use {a=https://github.com/Legendkiller21/MAS-Submods/tree/master/Paste}{i}{u}Paste{/u}{/i}{/a} for copying/pasting links.\n"
-            "Fully compatible with {a=https://github.com/multimokia/MAS-Submods/tree/NightMusic/Night%20Music}{i}{u}Nightmusic{/u}{/i}{/a}."
+            "A patched submod which allows you to listen to music from YouTube in the game. "
+            "Monika searches songs by names, titles and authors, before playing them for you."
         ),
         version="2.11",
         settings_pane="ytm_settings_pane",
@@ -19,9 +17,9 @@ init -990 python:
 init -989 python:
     if store.mas_submod_utils.isSubmodInstalled("Submod Updater Plugin"):
         store.sup_utils.SubmodUpdater(
-            submod="YouTube Music",
-            user_name="Booplicate",
-            repository_name="MAS-Submods-YouTubeMusic",
+            submod="YouTube Music Fixed",
+            user_name="GhostThe13th",
+            repository_name="MAS-Submods-YouTubeMusic-Fixed_",
             update_dir=""
         )
 

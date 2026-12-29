@@ -16,7 +16,7 @@ label ytm_monika_introduction:
     extend 3hub "It looks like we can listen to music directly from YouTube now!"
     m 1esa "I just need the name of the song that you want to listen to."
     # playlists support wen (soon:tm:)
-    m 3eua "You could also give me the link if you've found it already."
+    m 3eua "Heh.. you could say that I am a certified disc jockey as of now."
 
     if ytm_utils.isOnline():
         m 1eua "Would you like me to find some music for us right now?{nw}"
@@ -62,7 +62,7 @@ label ytm_monika_find_music:
             m 1eub "Of course!"
     else:
         m 1rksdla "..."
-        m 1rksdlb "We need an internet connection to listen to music online, [player]..."
+        m 1rksdlb "Let there be internet, [player].. so I can download music for us~"
         return
 
     python:
@@ -126,7 +126,7 @@ label ytm_monika_find_music:
                     lower_search_request
                 )
 
-                # Since I don't have plans to expand this, I'll leave it as is
+                # Since I don't have plans to expand this, I'll leave it as is - agreed
                 if (
                     not renpy.seen_label("ytm_monika_find_music.reaction_your_reality")
                     and "your reality" in lower_search_request
