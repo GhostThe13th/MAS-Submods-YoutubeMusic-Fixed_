@@ -1,7 +1,7 @@
 # MAS-Submods-YoutubeMusic-Fixed_
 **Brief overview:**
 * This is an **updated/patched** version of Booplicate's MAS Youtube Music Mod (https://github.com/Booplicate/MAS-Submods-YouTubeMusic).
-* This patched version i created uses *yt-dlp* video/audio downloader along with *Deno* runtime and *ffmpeg* for format conversion, they are inside the mod folder meaning it is all plug and play with no separate installation required! it's a standalone music player for Monika.
+* This patched version i created uses *yt-dlp* video/audio downloader along with *Deno* runtime and *ffmpeg* for format conversion, they are inside the mod folder meaning it is all plug and play with no separate installation required! it's a standalone music player for Monika. It works as of MAS version 0.12.20
 
 **Features and Requirements:**
 * Includes bundled **yt-dlp** | **Deno** | **ffmpeg** executables and binaries with no setup or configuration required.
