@@ -14,3 +14,5 @@
 * Download the .zip file from **Releases** section.
 * Extract the "game" and "lib" folders directly into your main DDLC folder (where DDLC.exe is located), overwriting existing files if prompted. Your final mod path should look like "DDLC-1.1.1-pc/game/Submods/YouTube Music"
 * And last but not least, DJing around with Monika.
+
+<img width="1920" height="1080" alt="Screenshot (218)" src="https://github.com/user-attachments/assets/07bd06a7-e9a7-49c9-a14a-1340f723fc72" />
