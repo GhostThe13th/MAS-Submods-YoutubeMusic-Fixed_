@@ -8,7 +8,7 @@ init -990 python:
             "A patched submod which allows you to listen to music from YouTube directly inside the game. "
             "Monika searches songs by names, titles and authors, before playing them for you."
         ),
-        version="1.0.0x",
+        version="1.0.0",
         settings_pane="ytm_settings_pane",
         version_updates={}
     )
